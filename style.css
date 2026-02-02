@@ -1,0 +1,113 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Page background */
+body {
+  background: #f3f3f3;
+  font-family: "Playfair Display", serif;
+}
+
+/* Paper container */
+.paper {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 30px;
+  border: 1px solid #000;
+}
+
+/* Header */
+.paper-title {
+  text-align: center;
+  font-size: 100px;
+  font-weight: 900;
+}
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 20px;
+  margin-top: 10px;
+  border-top: 1px solid #000;
+  border-bottom: 1px solid #000;
+  padding: 6px 0;
+}
+
+/* Headline */
+.headline {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.headline h2 {
+  font-size: 60px;
+  font-weight: 900;
+}
+
+.headline span {
+  font-family: "Great Vibes", cursive;
+  font-weight: 500;
+  font-size: 70px;
+}
+
+/* Content grid */
+.content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+/* Images (general) */
+.content img {
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: grayscale(100%);
+  margin-bottom: 15px;
+}
+.right img.photo {
+  margin-bottom: 0px;
+}
+
+/* Ticket image ONLY */
+.ticket {
+  width: 35%;
+  margin: 20px auto 0;
+  filter: none; /* keeps ticket clear */
+}
+
+/* Text */
+h3 {
+  font-size: 40px;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+p {
+  font-size: 18px;
+  line-height: 2;
+  text-align: justify;
+  margin-bottom: 20px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .content {
+    grid-template-columns: 1fr;
+  }
+
+  .headline h2 {
+    font-size: 36px;
+  }
+
+  .headline span {
+    font-size: 44px;
+  }
+
+  .ticket {
+    width: 80%;
+  }
+}
